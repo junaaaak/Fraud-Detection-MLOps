@@ -1,0 +1,9 @@
+project: customer_demo
+provider: local
+registry: feature_store.db
+offline_store:
+    type: file
+online_store:
+    type: sqlite
+    path: online_store.db
+entity_key_serialization_version: 3
